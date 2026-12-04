@@ -12,8 +12,8 @@
 
 <br><br>
 
-<a href="https://mtahaemenent.github.io/projects/avalanche-intelligence-platform"><img src="assets/card-avalanche.svg" width="272" alt="Avalanche Risk Intelligence Portal: decision support for avalanche awareness in northern Pakistan"></a>
-<a href="https://mtahaemenent.github.io/projects/ai-business-automation-agent"><img src="assets/card-agent.svg" width="272" alt="AI Business Automation Agent: runs business workflows, connects APIs and produces structured reports"></a>
-<a href="https://mtahaemenent.github.io/projects/ai-enabled-car-sales-platform"><img src="assets/card-carsales.svg" width="272" alt="AI-Enabled Car Sales Platform: full-stack dealership platform with lead management and automation"></a>
+<a href="https://mtahaemenent.github.io/projects/avalanche-intelligence-platform/"><img src="assets/card-avalanche.svg" width="272" alt="Avalanche Risk Intelligence Portal: decision support for avalanche awareness in northern Pakistan"></a>
+<a href="https://mtahaemenent.github.io/projects/ai-business-automation-agent/"><img src="assets/card-agent.svg" width="272" alt="AI Business Automation Agent: runs business workflows, connects APIs and produces structured reports"></a>
+<a href="https://mtahaemenent.github.io/projects/ai-enabled-car-sales-platform/"><img src="assets/card-carsales.svg" width="272" alt="AI-Enabled Car Sales Platform: full-stack dealership platform with lead management and automation"></a>
 
 </div>
